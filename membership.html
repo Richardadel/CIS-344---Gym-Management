@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Membership</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Membership Signup</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="classes.html">Classes</a>
+      <a href="trainers.html">Trainers</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Join CIS-344 Gym</h2>
+    <form id="memberForm">
+      <label>Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>Membership Type:</label>
+      <select id="membershipType" required>
+        <option value="">Select...</option>
+        <option value="Monthly">Monthly - $50</option>
+        <option value="Yearly">Yearly - $500</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CIS-344 Gym</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
