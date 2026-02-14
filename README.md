@@ -1,4 +1,4 @@
-# CIS-344 Gym Web Application: Jorge Santana.
+# CIS-344 Gym Web Application: 
 
 ## Overview
 
@@ -126,5 +126,6 @@ The MySQL database includes the following tables:
   logout.php
   dashboard.php
   README.md
+
 
 ---
